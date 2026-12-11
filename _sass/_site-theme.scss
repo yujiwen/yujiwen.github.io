@@ -222,8 +222,8 @@ a:focus-visible, button:focus-visible {
     vertical-align: -.16em;
     border-radius: 4px;
 }
-.page__content .works-note { margin-top: -.2em; font-size: 13.5px; letter-spacing: .2px; color: var(--ink-3); }
-
+/* The MMLab file is a wordmark; show only its square mark. */
+.page__content .inline-org__logo--mmlab { object-fit: cover; object-position: 0 50%; border-radius: 0; }
 /* Section headings: large, regular weight, tight tracking. */
 .page__content h1 {
     margin: 2.3em 0 .75em;
@@ -373,6 +373,18 @@ a:focus-visible, button:focus-visible {
     color: var(--blue);
     &::before { content: "·"; margin: 0 .45em 0 .35em; color: var(--ink-3); }
 }
+/* Google Scholar count inside the venue chip, kept current by fetch_google_scholar_stats.html. */
+.page__content a.venue__cites {
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+    text-decoration: none;
+    &::before { content: "·"; margin: 0 .45em 0 .35em; color: var(--ink-3); }
+    &:hover { color: var(--ink); }
+    &[hidden] { display: none; }
+}
+/* Team credits on a project card: the role leads the group it names. */
+.credit-role { font-weight: 500; color: var(--ink); }
+.credit-note { color: var(--ink-3); }
 
 /* ---- Education and experience ---- */
 .experience-box {

@@ -7,6 +7,22 @@
             var cachedCit = localStorage.getItem('total_cit_cache');
             if (Number(cachedCit) > defaultCitation) { citEl.textContent = Number(cachedCit); }
         }
+        // Per-paper counts in the venue chips follow the same rule: never lower than
+        // the number in the page or one seen on an earlier visit. Shown from CITE_MIN up.
+        var CITE_MIN = 100;
+        var paperCache = {};
+        try { paperCache = JSON.parse(localStorage.getItem('paper_cit_cache')) || {}; } catch (e) {}
+        function showPaperCitations(pubs) {
+            document.querySelectorAll('.venue__cites[data-gs]').forEach(function (el) {
+                var id = el.getAttribute('data-gs');
+                var n = Math.max(Number(el.getAttribute('data-n')) || 0, Number(paperCache[id]) || 0,
+                                 Number(pubs[id] && pubs[id]['num_citations']) || 0);
+                paperCache[id] = n;
+                el.textContent = n.toLocaleString('en-US') + ' citations';
+                el.hidden = n < CITE_MIN;
+            });
+        }
+        showPaperCitations({});
         {% if site.google_scholar_stats_use_cdn %}
         var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
         {% else %}
@@ -19,12 +35,8 @@
             if (citEl) { citEl.textContent = totalCitation; }
             // Persist the latest fetched value as the new default for future visits
             localStorage.setItem('total_cit_cache', totalCitation);
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
-            });
+            showPaperCitations(data['publications'] || {});
+            try { localStorage.setItem('paper_cit_cache', JSON.stringify(paperCache)); } catch (e) {}
         });
     })
 </script>

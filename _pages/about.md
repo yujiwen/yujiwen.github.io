@@ -17,9 +17,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-Hi, I'm **Jiwen**. I'm a Ph.D. student at [HKU-MMLab](https://mmlab.hk/), The University of Hong Kong, advised by Prof. [Xihui Liu](https://xh-liu.github.io/). I'm currently at <a class="inline-org" href="https://robotics.xiaomi.com/index.html"><img class="inline-org__logo" src="images/logo/xiaomi.png" alt="" width="18" height="18"><strong>Xiaomi Robotics</strong></a>, working closely with my friend [Yiran Qin](https://iranqin.github.io/).
-
-My research focuses on **robotics foundation models** and **self-evolving embodied intelligence**.
+Hi, I'm **Jiwen**. I'm a Ph.D. student at <a class="inline-org" href="https://mmlab.hk/"><img class="inline-org__logo inline-org__logo--mmlab" src="images/logo/HKU_MMLAB_text.png" alt="" width="18" height="18"><strong>HKU-MMLab</strong></a>, advised by Prof. [Xihui Liu](https://xh-liu.github.io/). I'm currently at <a class="inline-org" href="https://robotics.xiaomi.com/index.html"><img class="inline-org__logo" src="images/logo/xiaomi.png" alt="" width="18" height="18"><strong>Xiaomi Robotics</strong></a>, where I work closely with my friend [Yiran Qin](https://iranqin.github.io/) on **simulation infrastructure** and on **pretraining and post-training for VLA and RUA**.
 
 <strong>Open to collaborations</strong>: if these directions interest you, let's talk!
 
@@ -30,7 +28,7 @@ My research focuses on **robotics foundation models** and **self-evolving embodi
     /
     <button type="button" class="contact-trigger" data-contact-dialog="wechat-qr" aria-haspopup="dialog">WeChat</button>
   </span>
-  <a class="intro-action intro-action--link" href="https://scholar.google.com.hk/citations?user=uoRPLHIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar Citations: <strong id="total_cit">2938</strong></a>
+  <a class="intro-action intro-action--link" href="https://scholar.google.com.hk/citations?user=uoRPLHIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar Citations: <strong id="total_cit">3222</strong></a>
 </p>
 
 <!-- Email Modal -->
@@ -59,18 +57,18 @@ My research focuses on **robotics foundation models** and **self-evolving embodi
 <span class='anchor' id='publications'></span>
 # Selected Works
 
-<p class="works-note">*: equal contribution &nbsp;·&nbsp; #: corresponding author</p>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><video class="paper-video" data-src="videos/MemLearner.mp4" preload="none" poster="images/optimized/MemLearner-poster.webp" loop muted playsinline width="640" height="352"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Open Source 2026</div><video class="paper-video" data-src="videos/mibot-rua.mp4" preload="none" poster="images/optimized/mibot-rua-poster.webp" loop muted playsinline width="404" height="304"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
-<span class="paper-title"><strong>MemLearner: Learning to Query Context Memory for Video World Models</strong></span>
+<span class="paper-title"><strong>Mibot-RUA: A Harness for In-Loop Self-Improving Embodied Agents</strong></span>
 
-<u><strong>Jiwen Yu</strong></u>, Jianxiong Gao, Jianhong Bai, Yiran Qin, Kaiyi Huang, Quande Liu, Xintao Wang<sup>#</sup>, Pengfei Wan, Kun Gai, Xihui Liu<sup>#</sup>
+<span class="credit-role">Core contributors</span> <span class="credit-note">(alphabetical)</span>: Yutao Fan, Li Kang, Zhenyang Ni, <u><strong>Jiwen Yu</strong></u>, Heng Zhou; Yiran Qin (Technical Lead), Tao Kong
 
-<span class="venue">ECCV 2026</span>
+<span class="venue">Open Source 2026 <span class="venue__award">#1 on RoboDojo Agent Track</span></span>
 
-[**Paper**](https://arxiv.org/pdf/2606.31734) **|** [**Project Page**](https://yujiwen.github.io/memlearner/)
+Lets embodied agents write code to control robots and improve through closed-loop practice; 79.33% success across 1,700 RoboDojo evaluation episodes.
+
+[**GitHub**](https://github.com/ffanyt/Mibot-RUA-Preview) **|** [**Leaderboard**](https://robodojo-benchmark.com/LeaderBoard) **|** [**Post on X**](https://x.com/XiaomiTech_/status/2126285325362471011)
 </div>
 </div>
 
@@ -81,7 +79,7 @@ My research focuses on **robotics foundation models** and **self-evolving embodi
 
 <u><strong>Jiwen Yu</strong></u><sup></sup>, Jianhong Bai, Yiran Qin, Quande Liu<sup>#</sup>, Xintao Wang, Pengfei Wan, Di Zhang, Xihui Liu<sup>#</sup>
 
-<span class="venue">SIGGRAPH Asia 2025</span>
+<span class="venue">SIGGRAPH Asia 2025<a class="venue__cites" data-gs="uoRPLHIAAAAJ:0EnyYjriUFMC" data-n="238" href="https://scholar.google.com/scholar?cites=5732715643892015076">238 citations</a></span>
 
 [**Paper**](https://arxiv.org/pdf/2506.03141) **|** [**Project Page**](https://context-as-memory.github.io/) **|** [**Dataset**](https://huggingface.co/datasets/KwaiVGI/Context-as-Memory-Dataset)
 </div>
@@ -94,36 +92,9 @@ My research focuses on **robotics foundation models** and **self-evolving embodi
 
 <u><strong>Jiwen Yu</strong></u><sup>*</sup>, Yiran Qin<sup>*</sup>, Xintao Wang<sup>#</sup>, Pengfei Wan, Di Zhang, Xihui Liu<sup>#</sup>
 
-<span class="venue">ICCV 2025 <span class="venue__award">Highlight</span></span>
+<span class="venue">ICCV 2025 <span class="venue__award">Highlight</span><a class="venue__cites" data-gs="uoRPLHIAAAAJ:roLk4NBRz8UC" data-n="189" href="https://scholar.google.com/scholar?cites=2723334366421900530">189 citations</a></span>
 
 [**Paper**](https://arxiv.org/pdf/2501.08325) **|** [**Project Page**](https://yujiwen.github.io/gamefactory/) **|** [**GitHub**](https://github.com/KwaiVGI/GameFactory) **|** [**Dataset**](https://huggingface.co/datasets/KwaiVGI/GameFactory-Dataset)
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src="images/optimized/igv_survey-640.webp" srcset="images/optimized/igv_survey-320.webp 320w, images/optimized/igv_survey-640.webp 640w, images/optimized/igv_survey-960.webp 960w" sizes="220px" loading="lazy" decoding="async" alt="Interactive Generative Video" width="640" height="264"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<span class="paper-title"><strong>Position: Next-Generation Game Engines Should Be Built on Interactive Generative Video</strong></span>
-
-<u><strong>Jiwen Yu</strong></u><sup>*</sup>, Yiran Qin<sup>*</sup>, Haoxuan Che, Quande Liu, Xintao Wang<sup>#</sup>, Pengfei Wan, Di Zhang, Xihui Liu<sup>#</sup>  
-
-<span class="venue">NeurIPS 2026</span>
-
-[**Paper**](https://arxiv.org/abs/2503.17359)
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPRW 2026</div><video class="paper-video" data-src="videos/multiworld.mp4" preload="none" poster="images/optimized/multiworld-poster.webp" loop muted playsinline width="640" height="320"></video></div></div>
-<div class='paper-box-text' markdown="1">
-
-<span class="paper-title"><strong>MultiWorld: Scalable Multi-Agent Multi-View Video World Models</strong></span>
-
-Haoyu Wu, <u><strong>Jiwen Yu</strong></u>, Yingtian Zou, Xihui Liu
-
-<span class="venue">CVPR 2026 Workshop MARS-EAI <span class="venue__award">Best Paper Award</span></span>
-
-[**Paper**](https://arxiv.org/pdf/2604.18564) **|** [**Project Page**](https://multi-world.github.io/)
 </div>
 </div>
 
@@ -134,7 +105,7 @@ Haoyu Wu, <u><strong>Jiwen Yu</strong></u>, Yingtian Zou, Xihui Liu
 
 Yiran Qin<sup>*</sup>, Zhelun Shi<sup>*</sup>, <u><strong>Jiwen Yu</strong></u>, Xijun Wang, Enshen Zhou, Lijun Li, Zhenfei Yin, Xihui Liu, Lu Sheng, Jing Shao, Lei Bai, Wanli Ouyang, Ruimao Zhang
 
-<span class="venue">ICML 2025</span>
+<span class="venue">ICML 2025<a class="venue__cites" data-gs="uoRPLHIAAAAJ:_FxGoFyzp5QC" data-n="171" href="https://scholar.google.com/scholar?cites=358080476652275308,2300459427712679494">171 citations</a></span>
 
 [**Paper**](https://arxiv.org/pdf/2410.18072) **|** [**Project Page**](https://iranqin.github.io/WorldSimBench.github.io/)
 </div>
@@ -147,7 +118,7 @@ Yiran Qin<sup>*</sup>, Zhelun Shi<sup>*</sup>, <u><strong>Jiwen Yu</strong></u>,
 
 <u><strong>Jiwen Yu</strong></u>, Xuanyu Zhang, Youmin Xu, Jian Zhang<sup>#</sup>
 
-<span class="venue">NeurIPS 2023</span>
+<span class="venue">NeurIPS 2023<a class="venue__cites" data-gs="uoRPLHIAAAAJ:qjMakFHDy7sC" data-n="230" href="https://scholar.google.com/scholar?cites=7472944508336251635">230 citations</a></span>
 
 [**Paper**](https://arxiv.org/abs/2305.16936) **|** [**GitHub**](https://github.com/yujiwen/CRoSS)
 </div>
@@ -160,7 +131,7 @@ Yiran Qin<sup>*</sup>, Zhelun Shi<sup>*</sup>, <u><strong>Jiwen Yu</strong></u>,
 
 <u><strong>Jiwen Yu</strong></u>, Yinhuai Wang, Chen Zhao<sup>#</sup>, Bernard Ghanem, Jian Zhang<sup>#</sup>
 
-<span class="venue">ICCV 2023</span>
+<span class="venue">ICCV 2023<a class="venue__cites" data-gs="uoRPLHIAAAAJ:9yKSN-GCB0IC" data-n="453" href="https://scholar.google.com/scholar?cites=15504141706652812591">453 citations</a></span>
 
 [**Paper**](https://arxiv.org/abs/2303.09833) **|** [**GitHub**](https://github.com/yujiwen/FreeDoM)
 </div>
@@ -174,7 +145,7 @@ Yiran Qin<sup>*</sup>, Zhelun Shi<sup>*</sup>, <u><strong>Jiwen Yu</strong></u>,
 
 Yinhuai Wang<sup>*</sup>, <u><strong>Jiwen Yu</strong></u><sup>*</sup>, Jian Zhang<sup>#</sup>
 
-<span class="venue">ICLR 2023 <span class="venue__award">Spotlight</span></span>
+<span class="venue">ICLR 2023 <span class="venue__award">Spotlight</span><a class="venue__cites" data-gs="uoRPLHIAAAAJ:d1gkVwhDpl0C" data-n="1091" href="https://scholar.google.com/scholar?cites=17296818141853799466">1,091 citations</a></span>
 
 [**Paper**](https://arxiv.org/pdf/2212.00490) **|** [**GitHub**](https://github.com/wyhuai/DDNM) **|** [**Project Page**](https://wyhuai.github.io/ddnm.io/)
 </div>
