@@ -1,4 +1,4 @@
-// Homepage background: soft blue light drifting through the margins, drawn live
+// Homepage background: soft slate light drifting through the margins, drawn live
 // with WebGL2. The field is smooth, so it is rendered at a quarter of CSS
 // resolution and the browser scales the canvas up. It fades out before the
 // text column and pauses whenever the tab is hidden.
@@ -69,10 +69,10 @@
     '  vec2 q = vec2(fbm(p + vec2(0.0, t)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.8, 0.0)));',
     '  vec2 r = vec2(fbm(p + 1.7 * q + vec2(1.7, 9.2) + 0.6 * t), fbm(p + 1.7 * q + vec2(8.3, 2.8) - 0.5 * t));',
     '  float v = fbm(p + 1.5 * r);',
-    '  vec3 c = mix(vec3(0.82, 0.90, 1.00), vec3(0.40, 0.63, 0.98), smoothstep(0.30, 0.78, v));',
-    '  c = mix(c, vec3(0.30, 0.55, 0.96), edge * smoothstep(0.35, 0.75, v) * 0.35);',
-    '  c = mix(c, vec3(0.50, 0.84, 0.97), smoothstep(0.45, 0.85, r.x) * 0.5);',
-    '  c = mix(c, vec3(0.70, 0.66, 0.98), smoothstep(0.50, 0.90, q.y) * 0.35);',
+    '  vec3 c = mix(vec3(0.88, 0.90, 0.94), vec3(0.54, 0.60, 0.71), smoothstep(0.30, 0.78, v));',
+    '  c = mix(c, vec3(0.38, 0.44, 0.55), edge * smoothstep(0.35, 0.75, v) * 0.35);',
+    '  c = mix(c, vec3(0.72, 0.78, 0.88), smoothstep(0.45, 0.85, r.x) * 0.5);',
+    '  c = mix(c, vec3(0.82, 0.83, 0.86), smoothstep(0.50, 0.90, q.y) * 0.35);',
     // Two bright spots wander slowly, like light behind frosted glass.
     '  vec2 l1 = vec2(uSize.x * 0.06 + 70.0 * sin(uTime * 0.07), uSize.y * 0.30 + 90.0 * sin(uTime * 0.05 + 1.0));',
     '  vec2 l2 = vec2(uSize.x * 0.95 + 50.0 * sin(uTime * 0.06 + 2.0), uSize.y * 0.70 + 80.0 * sin(uTime * 0.045));',

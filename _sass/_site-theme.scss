@@ -1,22 +1,22 @@
 /* ==========================================================================
    Homepage theme — white, quiet, technical.
-   One typeface (Google Sans Flex), near-black text, a single blue, rounded
+   Xiaomi corporate look (mi.com/about, ir.mi.com): neutral greys, a charcoal top
+   bar, uppercase section heads, Xiaomi orange only in small accents. Rounded
    pills and image tiles. Colour comes from the logos, the paper thumbnails
    and the moving light in the margins (assets/js/glow.js).
    ========================================================================== */
 
 :root {
     --bg: #ffffff;
-    --surface: #f8f9fc;
-    --surface-2: #eff2f7;
-    --ink: #121317;
-    --ink-2: #45474d;
-    --ink-3: #74777e;
-    --rule: #e7e9ee;
-    --rule-strong: #d4d7de;
-    --blue: #0b57d0;
-    --blue-hover: #0842a0;
-    --blue-soft: #e8f0fe;
+    --surface: #f7f7f7;
+    --surface-2: #f0f0f0;
+    --ink: #191919;
+    --ink-2: #4d4d4d;
+    --ink-3: #767676;
+    --rule: #e8e8e8;
+    --rule-strong: #d4d4d4;
+    --accent: #ff6900;      /* Xiaomi orange: nav hover, icons, focus rings */
+    --accent-ink: #c94a00;  /* same hue, dark enough for small text on white */
     --font: "Google Sans Flex", "Google Sans", Arial, Helvetica, sans-serif;
     --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
 }
@@ -33,10 +33,10 @@ body {
 }
 input, button, select, textarea { font-family: var(--font); }
 
-::selection { background: rgba(11, 87, 208, .16); }
+::selection { background: rgba(255, 105, 0, .18); }
 
 a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--blue);
+    outline: 2px solid var(--accent);
     outline-offset: 3px;
     border-radius: 4px;
 }
@@ -71,10 +71,8 @@ a:focus-visible, button:focus-visible {
 
 /* ---- Top bar ---- */
 .masthead {
-    background: rgba(255, 255, 255, .78);
-    backdrop-filter: saturate(1.6) blur(16px);
-    -webkit-backdrop-filter: saturate(1.6) blur(16px);
-    border-bottom: 1px solid rgba(18, 19, 23, .06);
+    background: #fff;
+    border-bottom: 1px solid var(--rule);
     box-shadow: none;
 }
 .greedy-nav {
@@ -88,8 +86,8 @@ a:focus-visible, button:focus-visible {
         font-size: 14.5px;
         font-weight: 450;
         color: var(--ink);
-        transition: background-color .2s ease;
-        &:hover { background: var(--surface-2); color: var(--ink); }
+        transition: color .2s ease;
+        &:hover { background: transparent; color: var(--accent-ink); }
     }
     .visible-links {
         li:first-child a { margin-left: -12px; font-size: 17px; font-weight: 500; letter-spacing: -.2px; }
@@ -124,7 +122,7 @@ a:focus-visible, button:focus-visible {
         border: 0;
         border-radius: 50%;
         background: #fff;
-        box-shadow: 0 0 0 1px rgba(18, 19, 23, .06), 0 12px 30px -12px rgba(30, 70, 140, .40);
+        box-shadow: 0 0 0 1px rgba(18, 19, 23, .06), 0 12px 30px -12px rgba(18, 19, 23, .30);
     }
     .author__name {
         margin: .7em 0 .4em;
@@ -147,10 +145,10 @@ a:focus-visible, button:focus-visible {
             font-weight: 450;
             transition: color .18s ease;
             i { margin-right: 9px; }
-            &:hover { color: var(--blue); text-decoration: none; }
+            &:hover { color: var(--accent-ink); text-decoration: none; }
         }
-        .fa-map-marker, .fa-map-marker-alt { color: #ea4335; }
-        .fa-envelope { color: var(--blue); }
+        .fa-map-marker, .fa-map-marker-alt { color: var(--accent); }
+        .fa-envelope { color: var(--accent); }
         .fa-github { color: #181717; }
         .fa-graduation-cap { color: #4285f4; }
     }
@@ -201,10 +199,13 @@ a:focus-visible, button:focus-visible {
     a strong { color: inherit; }
 
     a {
-        color: var(--blue);
-        text-decoration: none;
-        transition: color .2s ease;
-        &:hover { color: var(--blue-hover); text-decoration: underline; text-underline-offset: 3px; }
+        color: var(--ink);
+        text-decoration: underline;
+        text-decoration-color: rgba(25, 25, 25, .25);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+        transition: color .2s ease, text-decoration-color .2s ease;
+        &:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
     }
 
     ul { padding-left: 1.1em; }
@@ -230,10 +231,11 @@ a:focus-visible, button:focus-visible {
     padding: 0;
     border: 0;
     font-family: var(--font);
-    font-weight: 450;
-    font-size: 2rem;
-    line-height: 1.15;
-    letter-spacing: -.035em;
+    font-weight: 500;
+    font-size: 1.55rem;
+    line-height: 1.2;
+    letter-spacing: .045em;
+    text-transform: uppercase;
     color: var(--ink);
 }
 .page__content h2 {
@@ -275,6 +277,7 @@ a:focus-visible, button:focus-visible {
     strong { font-variant-numeric: tabular-nums; }
 }
 .page__content a.intro-action--link {
+    text-decoration: none;
     border: 1px solid var(--rule-strong);
     background: #fff;
     color: var(--ink);
@@ -346,6 +349,7 @@ a:focus-visible, button:focus-visible {
                 align-items: center;
                 padding: 4px 13px;
                 border: 1px solid var(--rule-strong);
+                text-decoration: none;
                 border-radius: 999px;
                 color: var(--ink);
                 font-size: 13.5px;
@@ -370,7 +374,7 @@ a:focus-visible, button:focus-visible {
     letter-spacing: .2px;
 }
 .venue__award {
-    color: var(--blue);
+    color: var(--accent-ink);
     &::before { content: "·"; margin: 0 .45em 0 .35em; color: var(--ink-3); }
 }
 /* Google Scholar count inside the venue chip, kept current by fetch_google_scholar_stats.html. */
@@ -459,7 +463,7 @@ a:focus-visible, button:focus-visible {
     white-space: nowrap;
 }
 
-/* ---- Workshop note: a soft blue card ---- */
+/* ---- Workshop note: a soft grey card ---- */
 .workshop-recap {
     position: relative;
     margin: 2em 0 .4em;
@@ -467,8 +471,8 @@ a:focus-visible, button:focus-visible {
     border: 0;
     border-radius: 24px;
     background:
-        radial-gradient(120% 140% at 100% 0%, rgba(120, 170, 255, .32) 0%, rgba(120, 170, 255, 0) 55%),
-        linear-gradient(160deg, #eef4ff 0%, #f7f9fe 100%);
+        radial-gradient(120% 140% at 100% 0%, rgba(110, 125, 150, .20) 0%, rgba(110, 125, 150, 0) 55%),
+        linear-gradient(160deg, #f2f3f5 0%, #fafafa 100%);
 
     &__heading {
         display: flex;
@@ -563,7 +567,7 @@ html.contact-dialog-open { overflow: hidden; }
         font-size: 12px;
         font-weight: 500;
         letter-spacing: 1.2px;
-        color: var(--blue);
+        color: var(--accent-ink);
     }
     .contact-dialog__heading {
         margin: 0 0 10px;
@@ -598,8 +602,8 @@ html.contact-dialog-open { overflow: hidden; }
         transition: background-color .2s ease;
         &:hover { background: #2b2d33; }
     }
-    &__mail { color: var(--blue); font-size: 14px; text-decoration: none; &:hover { text-decoration: underline; } }
-    .contact-dialog__status { min-height: 20px; margin: 12px 0 0; color: var(--blue); font-size: 13px; }
+    &__mail { color: var(--accent-ink); font-size: 14px; text-decoration: none; &:hover { text-decoration: underline; } }
+    .contact-dialog__status { min-height: 20px; margin: 12px 0 0; color: var(--accent-ink); font-size: 13px; }
     &__qr {
         width: 236px;
         max-width: 100%;
@@ -648,12 +652,12 @@ html.contact-dialog-open { overflow: hidden; }
                 line-height: 1.4;
             }
             i { font-size: 13px; }
-            .fa-envelope { color: var(--blue); }
+            .fa-envelope { color: var(--accent); }
             .fa-github { color: #181717; }
             .fa-graduation-cap { color: #4285f4; }
         }
     }
-    .page__content h1 { margin-top: 1.9em; font-size: 1.7rem; }
+    .page__content h1 { margin-top: 1.9em; font-size: 1.3rem; }
     .page__content > p:nth-of-type(-n+3) { font-size: 16.5px; }
 }
 @media (max-width: 600px) {

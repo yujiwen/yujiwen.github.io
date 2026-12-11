@@ -25,15 +25,15 @@
     /* Without animation: the same light, held still. */
     &.glow-still {
         background:
-            radial-gradient(38vw 55vh at 4% 28%, rgba(110, 160, 245, .40), rgba(110, 160, 245, 0) 70%),
-            radial-gradient(28vw 50vh at 98% 72%, rgba(120, 190, 245, .38), rgba(120, 190, 245, 0) 70%),
+            radial-gradient(38vw 55vh at 4% 28%, rgba(110, 125, 150, .34), rgba(110, 125, 150, 0) 70%),
+            radial-gradient(28vw 50vh at 98% 72%, rgba(150, 165, 190, .32), rgba(150, 165, 190, 0) 70%),
             #fff;
     }
     &.glow-still &__canvas { display: none; }
 }
 @media (max-width: 924px) {
     .site-glow.glow-still {
-        background: radial-gradient(90vw 36vh at 20% 0%, rgba(110, 160, 245, .36), rgba(110, 160, 245, 0) 70%), #fff;
+        background: radial-gradient(90vw 36vh at 20% 0%, rgba(110, 125, 150, .30), rgba(110, 125, 150, 0) 70%), #fff;
     }
 }
 @media (prefers-reduced-motion: reduce) {
